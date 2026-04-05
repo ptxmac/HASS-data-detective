@@ -27,7 +27,7 @@ setup(
     description=PROJECT_DESCRIPTION,
     long_description=PROJECT_LONG_DESCRIPTION,
     install_requires=REQUIRES,
-    python_requires=">=3.12,<3.13",
+    python_requires=">=3.12,<3.14",
     license="MIT",
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -37,5 +37,6 @@ setup(
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
     ],
 )
